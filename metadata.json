@@ -1,0 +1,6 @@
+{
+  "name": "A Very Polite City — Character & Prop Studio",
+  "description": "Episode 1 supporting cast and socketed prop 3D look-dev studio with Pino-compatible BlockRig articulation and Blender GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
